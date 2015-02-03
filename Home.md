@@ -27,5 +27,8 @@
 * gzipv1
 * gzipv2
 * gzipv3
+* grep0
+* grep1
+* grep2
 
 ## you can download all the data [here](http://pan.baidu.com/s/10I6vk)
